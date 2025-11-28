@@ -1,4 +1,4 @@
-# Gamertribe MVP
+# Propiedadai MVP
 
 ## ¡Haz Fork de este repositorio!
 
